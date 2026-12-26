@@ -2,17 +2,17 @@
 
 Vanta requires a privately created account. Sign in with your email and password, then choose a profile. Your household can use up to four profiles without pairing computers. Never post passwords, setup codes, account data or configured addon links in an issue.
 
-## Windows x64 Stable · v0.3.62
+## Windows x64 Stable · v0.3.63
 
-[Installer](https://github.com/chikzter/VANTA-Releases/releases/download/v0.3.62/VANTA_Windows_Setup_v0.3.62_x64.exe) · [Portable ZIP](https://github.com/chikzter/VANTA-Releases/releases/download/v0.3.62/VANTA_Windows_Portable_v0.3.62_x64.zip) · [SHA-256 checksums](https://github.com/chikzter/VANTA-Releases/releases/download/v0.3.62/SHA256SUMS.txt) · [Release notes](https://github.com/chikzter/VANTA-Releases/releases/tag/v0.3.62)
+[Installer](https://github.com/chikzter/VANTA-Releases/releases/download/v0.3.63/VANTA_Windows_Setup_v0.3.63_x64.exe) · [Portable ZIP](https://github.com/chikzter/VANTA-Releases/releases/download/v0.3.63/VANTA_Windows_Portable_v0.3.63_x64.zip) · [SHA-256 checksums](https://github.com/chikzter/VANTA-Releases/releases/download/v0.3.63/SHA256SUMS.txt) · [Release notes](https://github.com/chikzter/VANTA-Releases/releases/tag/v0.3.63)
 
 On Windows 10 or 11 x64 use the installer or extract the entire Portable ZIP. Keep the player, runtime notices and licences alongside VANTA.exe. Microsoft Evergreen WebView2 is required. Existing installations can check for signed Stable updates under Settings → Updates. Update manifests use Ed25519 signatures. Windows binaries do not carry Authenticode signatures.
 
-## Linux x64 Preview · v0.3.62
+## Linux x64 Preview · v0.3.63
 
-[Portable archive](https://github.com/chikzter/VANTA-Releases/releases/download/v0.3.62-linux-preview/VANTA_Linux_Portable_v0.3.62_x64.tar.gz) · [SHA-256 checksum](https://github.com/chikzter/VANTA-Releases/releases/download/v0.3.62-linux-preview/VANTA_Linux_Portable_v0.3.62_x64.tar.gz.sha256) · [Dependencies and installation](https://github.com/chikzter/VANTA-Releases/releases/tag/v0.3.62-linux-preview)
+[Portable archive](https://github.com/chikzter/VANTA-Releases/releases/download/v0.3.63-linux-preview/VANTA_Linux_Portable_v0.3.63_x64.tar.gz) · [SHA-256 checksum](https://github.com/chikzter/VANTA-Releases/releases/download/v0.3.63-linux-preview/VANTA_Linux_Portable_v0.3.63_x64.tar.gz.sha256) · [Dependencies and installation](https://github.com/chikzter/VANTA-Releases/releases/tag/v0.3.63-linux-preview)
 
-Close v0.3.61 and extract the verified archive into a fresh writable folder. Keep the old folder, user account, data paths and unlocked keyring. Starting with v0.3.62 use Settings → Updates → Check Linux Preview. This channel remains separate from Windows Stable. Debian 13 VM testing passed. Full platform parity remains incomplete. WebKit can still exit intermittently. Physical controllers and wider hardware configurations have limited coverage.
+For manual upgrades, close Vanta and extract the verified archive into a fresh writable folder. Keep the old folder, user account, data paths and unlocked keyring. Starting with v0.3.62 use Settings → Updates → Check Linux Preview. This channel remains separate from Windows Stable. Debian 13 VM testing passed. Full platform parity remains incomplete. WebKit can still exit intermittently. Physical controllers and wider hardware configurations have limited coverage.
 
 ## Your library
 
@@ -20,6 +20,6 @@ Back up application data before upgrading. On Linux keep a matching backup of th
 
 ## Rollback
 
-Close Vanta and preserve newer data separately. Use the previous [Windows Stable](https://github.com/chikzter/VANTA-Releases/releases/tag/v0.3.61) or [Linux Preview](https://github.com/chikzter/VANTA-Releases/releases/tag/v0.3.61-linux-preview) installation with its matching pre-upgrade backup and original credentials. The earlier release uses its previous account system and cannot read new cloud changes. Keep your Linux keyring with the matching backup.
+Close Vanta and preserve newer data separately. Use the previous [Windows Stable](https://github.com/chikzter/VANTA-Releases/releases/tag/v0.3.62) or [Linux Preview](https://github.com/chikzter/VANTA-Releases/releases/tag/v0.3.62-linux-preview) installation with its matching pre-upgrade backup and original credentials. Keep v0.3.61 for legacy migration only. Keep your Linux keyring with the matching backup.
 
 [All releases and previous versions](https://github.com/chikzter/VANTA-Releases/releases)
